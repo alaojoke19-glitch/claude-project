@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Kynetiq — Managed Remote Operations</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+body{margin:0;background:#05070D}
+html{scroll-behavior:smooth}
+a{color:#2CE5FF}a:hover{color:#9CF3FF}
+.kx-grid{background-image:linear-gradient(rgba(44,229,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(44,229,255,.06) 1px,transparent 1px);background-size:56px 56px}
+.kx-btn{transition:transform .15s,box-shadow .15s}.kx-btn:hover{transform:translateY(-2px);box-shadow:0 0 0 1px #2CE5FF,0 8px 32px rgba(44,229,255,.25)}
+.kx-card{transition:border-color .2s,background .2s}.kx-card:hover{border-color:#2CE5FF !important}
+.kx-nav a{color:#AEB8D6;text-decoration:none}.kx-nav a:hover{color:#FFFFFF}
+.kx-pulse{animation:kxp 1.6s ease-in-out infinite}@keyframes kxp{0%,100%{opacity:1}50%{opacity:.25}}
+.kx-scan{animation:kxs 4s linear infinite}@keyframes kxs{0%{top:0}100%{top:100%}}
+.kx-in{width:100%;box-sizing:border-box;background:#0A0F1C;border:1px solid #1E2A47;color:#E8EEFF;border-radius:10px;padding:14px 16px;font:15px Inter,system-ui,sans-serif;outline:none}
+.kx-in:focus{border-color:#2CE5FF}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #E8EEFF; background: #05070D; min-height: 100vh">
+
+<!-- NAV -->
+<header style="position: sticky; top: 0; z-index: 20; background: rgba(5,7,13,.86); backdrop-filter: blur(12px); border-bottom: 1px solid #141C33">
+<div style="max-width: 1240px; margin: 0 auto; padding: 16px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="#top" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #FFFFFF">
+<svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><path d="M17 1 31 9v16l-14 8-14-8V9z" fill="none" stroke="#2CE5FF" stroke-width="1.6"/><path d="M12 10v14M12 17l8-7M14.5 15l6 9" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg>
+<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 22px; letter-spacing: .04em">KYNETIQ</span>
+</a>
+<nav class="kx-nav" style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 14px; font-weight: 500">
+<a href="#departments">Departments</a>
+<a href="#process">How it works</a>
+<a href="#pricing">Pricing</a>
+<a href="#network">Join the network</a>
+<a href="#faq">FAQ</a>
+</nav>
+<a href="#contact" class="kx-btn" style="background: #2CE5FF; color: #031018; text-decoration: none; font-weight: 600; font-size: 14px; padding: 12px 20px; border-radius: 999px; min-height: 20px">Book an ops audit</a>
+</div>
+</header>
+
+<!-- HERO -->
+<section id="top" class="kx-grid" style="position: relative; overflow: hidden; border-bottom: 1px solid #141C33">
+<div style="position: absolute; width: 640px; height: 640px; right: -160px; top: -200px; border-radius: 50%; background: radial-gradient(circle, rgba(44,229,255,.16), transparent 65%)" aria-hidden="true"></div>
+<div style="position: relative; max-width: 1240px; margin: 0 auto; padding: 96px 24px 104px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; align-items: center; gap: 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .14em; color: #2CE5FF">
+<span class="kx-pulse" style="width: 8px; height: 8px; border-radius: 50%; background: #2CE5FF"></span>
+MANAGED REMOTE OPERATIONS · LAGOS → GLOBAL
+</div>
+<h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(42px, 6vw, 76px); line-height: 1.02; letter-spacing: -.03em; text-wrap: balance">Your operations, engineered to run <span style="color: #2CE5FF">without you.</span></h1>
+<p style="margin: 0; font-size: 19px; line-height: 1.6; color: #AEB8D6; max-width: 580px; text-wrap: pretty">Kynetiq recruits, trains and supervises a dedicated team of remote operators who take customer service, onboarding, follow-ups, admin, outreach and reporting off your plate. You get the output of a full operations department — managed, measured and accountable.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px">
+<a href="#contact" class="kx-btn" style="background: #2CE5FF; color: #031018; text-decoration: none; font-weight: 600; font-size: 16px; padding: 16px 28px; border-radius: 999px">Book a free ops audit →</a>
+<a href="#departments" class="kx-btn" style="border: 1px solid #2A3658; color: #E8EEFF; text-decoration: none; font-weight: 500; font-size: 16px; padding: 16px 28px; border-radius: 999px">Explore departments</a>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8A96B8">
+<span style="border: 1px solid #1E2A47; padding: 8px 12px; border-radius: 6px">Vetted &amp; trained operators</span>
+<span style="border: 1px solid #1E2A47; padding: 8px 12px; border-radius: 6px">One ops lead per account</span>
+<span style="border: 1px solid #1E2A47; padding: 8px 12px; border-radius: 6px">Weekly performance reports</span>
+</div>
+</div>
+
+<!-- console -->
+<div style="flex: 1 1 420px; min-width: 0; position: relative">
+<div style="position: relative; overflow: hidden; background: #0A0F1C; border: 1px solid #1E2A47; border-radius: 18px; box-shadow: 0 40px 120px rgba(0,0,0,.6), 0 0 0 1px rgba(44,229,255,.08)">
+<div class="kx-scan" style="position: absolute; left: 0; right: 0; height: 2px; background: rgba(44,229,255,.35); box-shadow: 0 0 16px #2CE5FF" aria-hidden="true"></div>
+<div style="display: flex; justify-content: space-between; align-items: center; padding: 16px 20px; border-bottom: 1px solid #1E2A47; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8A96B8">
+<span>KYNETIQ / OPS CONSOLE</span>
+<span style="display: flex; align-items: center; gap: 8px; color: #7DFFB0"><span class="kx-pulse" style="width: 7px; height: 7px; border-radius: 50%; background: #7DFFB0"></span>LIVE</span>
+</div>
+<div style="padding: 20px; display: flex; flex-direction: column; gap: 10px">
+<sc-for list="{{tasks}}" as="t" hint-placeholder-count="5">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 16px; background: #0E1426; border: 1px solid #18213B; border-radius: 10px">
+<div style="display: flex; flex-direction: column; gap: 4px; min-width: 0">
+<span style="font-size: 14px; font-weight: 500; color: #E8EEFF">{{t.name}}</span>
+<span style="font-size: 12px; color: #8A96B8">{{t.meta}}</span>
+</div>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; padding: 5px 9px; border-radius: 5px; white-space: nowrap; color: {{t.fg}}; background: {{t.bg}}">{{t.status}}</span>
+</div>
+</sc-for>
+<div style="margin-top: 8px; padding: 16px; border: 1px dashed #1E2A47; border-radius: 10px; display: flex; flex-direction: column; gap: 12px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #8A96B8; letter-spacing: .1em">THROUGHPUT · SAMPLE WEEK</span>
+<div style="display: flex; align-items: flex-end; gap: 8px; height: 64px" aria-hidden="true">
+<sc-for list="{{bars}}" as="b" hint-placeholder-count="7">
+<div style="flex: 1; border-radius: 4px 4px 0 0; background: #2CE5FF; opacity: {{b.o}}; height: {{b.h}}"></div>
+</sc-for>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- WHAT WE ARE -->
+<section style="max-width: 1240px; margin: 0 auto; padding: 96px 24px; display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start">
+<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .14em; color: #2CE5FF">// THE MODEL</span>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: clamp(32px, 4vw, 48px); line-height: 1.08; letter-spacing: -.02em">Not a freelancer marketplace. An operations department you rent.</h2>
+</div>
+<div style="flex: 1 1 520px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 16px">
+<div style="padding: 24px; border: 1px solid #1E2A47; border-radius: 14px; background: #0A0F1C; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9D8CFF">01 / YOU PAY ONE INVOICE</span>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #AEB8D6">No hiring, payroll, or chasing contractors. Kynetiq contracts, pays and manages every operator on your account.</p>
+</div>
+<div style="padding: 24px; border: 1px solid #1E2A47; border-radius: 14px; background: #0A0F1C; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9D8CFF">02 / WE OWN QUALITY</span>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #AEB8D6">Every operator is trained on your SOPs and tools, then supervised by a Kynetiq ops lead who answers for the results.</p>
+</div>
+<div style="padding: 24px; border: 1px solid #1E2A47; border-radius: 14px; background: #0A0F1C; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9D8CFF">03 / YOU SEE EVERYTHING</span>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #AEB8D6">Clean CRM records, weekly reports and a direct line to your ops lead — no black box.</p>
+</div>
+<div style="padding: 24px; border: 1px solid #1E2A47; border-radius: 14px; background: #0A0F1C; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9D8CFF">04 / SCALE ON DEMAND</span>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #AEB8D6">Add operators for a busy season, a new campaign or a new department — and scale back down when it ends.</p>
+</div>
+</div>
+</section>
+
+<!-- DEPARTMENTS -->
+<section id="departments" style="border-top: 1px solid #141C33; border-bottom: 1px solid #141C33; background: #070A13">
+<div style="max-width: 1240px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 760px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .14em; color: #2CE5FF">// DEPARTMENTS</span>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: clamp(32px, 4vw, 48px); line-height: 1.08; letter-spacing: -.02em">Seven departments. Plug in one, or run them all.</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #AEB8D6">Pick a department to see what your team handles day to day.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 32px; align-items: stretch">
+<div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
+<sc-for list="{{services}}" as="s" hint-placeholder-count="7">
+<button onClick="{{s.pick}}" style="display: flex; align-items: center; gap: 14px; text-align: left; cursor: pointer; padding: 16px 18px; min-height: 56px; border-radius: 12px; font: 500 15px Inter, system-ui, sans-serif; color: {{s.fg}}; background: {{s.bg}}; border: 1px solid {{s.bd}}">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; opacity: .8">{{s.code}}</span>
+<span>{{s.name}}</span>
+</button>
+</sc-for>
+</div>
+<div style="flex: 2 1 520px; min-width: 0; padding: 40px; border-radius: 18px; border: 1px solid #2CE5FF; background: #0A0F1C; display: flex; flex-direction: column; gap: 24px; box-shadow: 0 0 60px rgba(44,229,255,.08)">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .14em; color: #2CE5FF">{{active.code}} · ACTIVE MODULE</span>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 34px; letter-spacing: -.02em">{{active.name}}</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.65; color: #AEB8D6">{{active.desc}}</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr)); gap: 12px">
+<sc-for list="{{active.items}}" as="it" hint-placeholder-count="4">
+<div style="display: flex; gap: 12px; align-items: flex-start; padding: 14px; border-radius: 10px; background: #0E1426; border: 1px solid #18213B">
+<svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" style="flex: none; margin-top: 2px"><path d="M3 9.5 7 13l8-8" fill="none" stroke="#2CE5FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<span style="font-size: 14px; line-height: 1.5; color: #E8EEFF">{{it}}</span>
+</div>
+</sc-for>
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; padding-top: 20px; border-top: 1px solid #1E2A47">
+<span style="font-size: 14px; color: #8A96B8"><strong style="color: #E8EEFF; font-weight: 600">Ideal for:</strong> {{active.ideal}}</span>
+<a href="#contact" style="font-weight: 600; font-size: 14px; text-decoration: none">Staff this department →</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- PROCESS -->
+<section id="process" style="max-width: 1240px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 760px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .14em; color: #2CE5FF">// DEPLOYMENT PROTOCOL</span>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: clamp(32px, 4vw, 48px); line-height: 1.08; letter-spacing: -.02em">From first call to a running team in four steps.</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 16px">
+<sc-for list="{{steps}}" as="st" hint-placeholder-count="4">
+<div class="kx-card" style="padding: 28px; border: 1px solid #1E2A47; border-radius: 16px; background: #0A0F1C; display: flex; flex-direction: column; gap: 14px">
+<span style="font-family: 'Space Grotesk', sans-serif; font-size: 44px; font-weight: 700; color: #1E2A47; line-height: 1">{{st.n}}</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .12em; color: #2CE5FF">{{st.tag}}</span>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px">{{st.title}}</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #AEB8D6">{{st.body}}</p>
+</div>
+</sc-for>
+</div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing" style="border-top: 1px solid #141C33; background: #070A13">
+<div style="max-width: 1240px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 640px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .14em; color: #2CE5FF">// OPS PODS</span>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: clamp(32px, 4vw, 48px); line-height: 1.08; letter-spacing: -.02em">Simple monthly pods. No hiring costs.</h2>
+</div>
+<div style="display: flex; gap: 4px; padding: 4px; border: 1px solid #1E2A47; border-radius: 999px; background: #0A0F1C">
+<button onClick="{{setMonthly}}" style="cursor: pointer; border: 0; border-radius: 999px; padding: 12px 20px; min-height: 44px; font: 600 14px Inter, sans-serif; color: {{mFg}}; background: {{mBg}}">Monthly</button>
+<button onClick="{{setQuarterly}}" style="cursor: pointer; border: 0; border-radius: 999px; padding: 12px 20px; min-height: 44px; font: 600 14px Inter, sans-serif; color: {{qFg}}; background: {{qBg}}">Quarterly · save 10%</button>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 20px">
+<sc-for list="{{plans}}" as="p" hint-placeholder-count="3">
+<div style="padding: 36px; border-radius: 18px; background: #0A0F1C; display: flex; flex-direction: column; gap: 22px; border: 1px solid {{p.bd}}">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 24px">{{p.name}}</h3>
+<sc-if value="{{p.hot}}" hint-placeholder-val="{{false}}"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .1em; color: #031018; background: #2CE5FF; padding: 5px 10px; border-radius: 5px">MOST CHOSEN</span></sc-if>
+</div>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #AEB8D6">{{p.tag}}</p>
+<div style="display: flex; align-items: baseline; gap: 8px">
+<span style="font-family: 'Space Grotesk', sans-serif; font-size: 44px; font-weight: 700; letter-spacing: -.02em">{{p.price}}</span>
+<span style="font-size: 14px; color: #8A96B8">{{p.unit}}</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px; flex: 1">
+<sc-for list="{{p.feats}}" as="f" hint-placeholder-count="5">
+<div style="display: flex; gap: 10px; align-items: flex-start; font-size: 14px; line-height: 1.5; color: #E8EEFF">
+<svg width="16" height="16" viewBox="0 0 18 18" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M3 9.5 7 13l8-8" fill="none" stroke="#2CE5FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>{{f}}
+</div>
+</sc-for>
+</div>
+<a href="#contact" class="kx-btn" style="text-align: center; text-decoration: none; font-weight: 600; font-size: 15px; padding: 15px; border-radius: 999px; color: {{p.btnFg}}; background: {{p.btnBg}}; border: 1px solid #2CE5FF">{{p.cta}}</a>
+</div>
+</sc-for>
+</div>
+<p style="margin: 0; font-size: 13px; color: #8A96B8">Prices in Nigerian naira, excluding VAT. International clients are billed in USD — ask for a quote.</p>
+</div>
+</section>
+
+<!-- INDUSTRIES + FOUNDER -->
+<section style="max-width: 1240px; margin: 0 auto; padding: 96px 24px; display: flex; flex-wrap: wrap; gap: 48px">
+<div style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .14em; color: #2CE5FF">// WHO WE POWER</span>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: clamp(30px, 3.6vw, 42px); line-height: 1.1; letter-spacing: -.02em">Built for growing businesses that run on follow-up.</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<sc-for list="{{industries}}" as="ind" hint-placeholder-count="6">
+<span style="padding: 12px 18px; border: 1px solid #1E2A47; border-radius: 999px; font-size: 14px; color: #E8EEFF; background: #0A0F1C">{{ind}}</span>
+</sc-for>
+</div>
+</div>
+<div style="flex: 1 1 480px; min-width: 0; padding: 36px; border-radius: 18px; border: 1px solid #1E2A47; background: #0A0F1C; display: flex; flex-direction: column; gap: 18px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .14em; color: #9D8CFF">FOUNDER'S NOTE</span>
+<p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; line-height: 1.45; color: #FFFFFF">“I spent years inside the engine room — chasing payments, onboarding families, reactivating paused clients, coordinating tutors and writing the weekly reports management relied on. Then I did lead generation and partnership outreach for a property business. Kynetiq packages that playbook into a team you can switch on.”</p>
+<div style="display: flex; align-items: center; gap: 14px">
+<div style="width: 48px; height: 48px; border-radius: 50%; border: 1px solid #2CE5FF; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700; color: #2CE5FF">R</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<span style="font-weight: 600">Rachel</span>
+<span style="font-size: 13px; color: #8A96B8">Founder &amp; CEO, Kynetiq</span>
+</div>
+</div>
+</div>
+</section>
+
+<!-- NETWORK -->
+<section id="network" class="kx-grid" style="border-top: 1px solid #141C33; border-bottom: 1px solid #141C33">
+<div style="max-width: 1240px; margin: 0 auto; padding: 96px 24px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .14em; color: #2CE5FF">// THE KYNETIQ NETWORK</span>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: clamp(32px, 4vw, 48px); line-height: 1.08; letter-spacing: -.02em">Remote professional? Get steady work, training and a career path.</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #AEB8D6">We onboard customer service reps, virtual assistants, sales callers, CRM specialists and education coordinators. Kynetiq finds the clients, trains you on their systems and pays you on time — every time.</p>
+<a href="#contact" onClick="{{applyTalent}}" class="kx-btn" style="align-self: flex-start; border: 1px solid #2CE5FF; color: #2CE5FF; text-decoration: none; font-weight: 600; font-size: 15px; padding: 15px 26px; border-radius: 999px">Apply to the network →</a>
+</div>
+<div style="flex: 1 1 420px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(190px, 100%), 1fr)); gap: 12px">
+<sc-for list="{{perks}}" as="pk" hint-placeholder-count="4">
+<div style="padding: 22px; border: 1px solid #1E2A47; border-radius: 14px; background: rgba(10,15,28,.9); display: flex; flex-direction: column; gap: 8px">
+<span style="font-family: 'Space Grotesk', sans-serif; font-size: 18px; font-weight: 600">{{pk.t}}</span>
+<span style="font-size: 14px; line-height: 1.5; color: #AEB8D6">{{pk.d}}</span>
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" style="max-width: 900px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .14em; color: #2CE5FF">// FAQ</span>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: clamp(32px, 4vw, 48px); line-height: 1.08; letter-spacing: -.02em">Questions, answered.</h2>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<sc-for list="{{faqs}}" as="q" hint-placeholder-count="6">
+<div style="border: 1px solid {{q.bd}}; border-radius: 14px; background: #0A0F1C">
+<button onClick="{{q.toggle}}" style="width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 16px; text-align: left; cursor: pointer; background: transparent; border: 0; padding: 22px 24px; min-height: 64px; font: 600 17px 'Space Grotesk', sans-serif; color: #E8EEFF">
+<span>{{q.q}}</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 20px; color: #2CE5FF">{{q.sign}}</span>
+</button>
+<sc-if value="{{q.open}}" hint-placeholder-val="{{false}}">
+<p style="margin: 0; padding: 0 24px 24px; font-size: 15px; line-height: 1.65; color: #AEB8D6">{{q.a}}</p>
+</sc-if>
+</div>
+</sc-for>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" style="border-top: 1px solid #141C33; background: #070A13">
+<div style="max-width: 1240px; margin: 0 auto; padding: 96px 24px; display: flex; flex-wrap: wrap; gap: 48px">
+<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .14em; color: #2CE5FF">// OPEN A CHANNEL</span>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: clamp(32px, 4vw, 48px); line-height: 1.08; letter-spacing: -.02em">Book your free 30-minute ops audit.</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #AEB8D6">Tell us where work is piling up. We'll map what to hand off first and send you a team proposal within 48 hours.</p>
+<div style="display: flex; flex-direction: column; gap: 14px; font-size: 15px">
+<a href="mailto:hello@kynetiq.ng" style="display: flex; gap: 14px; align-items: center; text-decoration: none; color: #E8EEFF"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8A96B8; width: 84px">EMAIL</span>hello@kynetiq.ng</a>
+<a href="tel:+2349015550147" style="display: flex; gap: 14px; align-items: center; text-decoration: none; color: #E8EEFF"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8A96B8; width: 84px">PHONE</span>+234 901 555 0147</a>
+<a href="https://wa.me/2349015550147" style="display: flex; gap: 14px; align-items: center; text-decoration: none; color: #E8EEFF"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8A96B8; width: 84px">WHATSAPP</span>+234 901 555 0147</a>
+<div style="display: flex; gap: 14px; align-items: flex-start"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8A96B8; width: 84px; flex: none; padding-top: 3px">HQ</span><span>Level 4, The Grid Hub, 12 Admiralty Way, Lekki Phase 1, Lagos</span></div>
+<div style="display: flex; gap: 14px; align-items: center"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8A96B8; width: 84px">HOURS</span>Mon–Fri · 8:00–18:00 WAT</div>
+</div>
+</div>
+
+<div style="flex: 1 1 520px; min-width: 0; padding: 36px; border-radius: 18px; border: 1px solid #1E2A47; background: #0A0F1C">
+<sc-if value="{{sent}}" hint-placeholder-val="{{false}}">
+<div style="display: flex; flex-direction: column; gap: 18px; align-items: flex-start; padding: 24px 0">
+<svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><path d="M28 3 50 15.5v25L28 53 6 40.5v-25z" fill="none" stroke="#2CE5FF" stroke-width="2"/><path d="M19 28.5l6 6 12-13" fill="none" stroke="#2CE5FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .14em; color: #7DFFB0">SIGNAL RECEIVED · {{ticket}}</span>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 30px">Thanks — we're on it.</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #AEB8D6">An ops lead will reach out within one business day to schedule your audit. Keep your reference number handy.</p>
+<button onClick="{{reset}}" style="cursor: pointer; background: transparent; border: 1px solid #2A3658; color: #E8EEFF; border-radius: 999px; padding: 12px 22px; min-height: 44px; font: 500 14px Inter, sans-serif">Send another request</button>
+</div>
+</sc-if>
+<sc-if value="{{notSent}}" hint-placeholder-val="{{true}}">
+<form onSubmit="{{submit}}" style="display: flex; flex-direction: column; gap: 18px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 16px">
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 13px; color: #AEB8D6">Full name<input class="kx-in" name="name" required placeholder="Ada Okafor"></label>
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 13px; color: #AEB8D6">Company<input class="kx-in" name="company" placeholder="Company name"></label>
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 13px; color: #AEB8D6">Work email<input class="kx-in" type="email" name="email" required placeholder="you@company.com"></label>
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 13px; color: #AEB8D6">Phone / WhatsApp<input class="kx-in" type="tel" name="phone" placeholder="+234 …"></label>
+</div>
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 13px; color: #AEB8D6">I'm interested in
+<select class="kx-in" name="interest" value="{{interest}}" onChange="{{pickInterest}}">
+<option>Staffing a department for my business</option>
+<option>A full multi-department ops pod</option>
+<option>Joining the Kynetiq talent network</option>
+<option>Partnerships / referrals</option>
+</select>
+</label>
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 13px; color: #AEB8D6">Where is work piling up?<textarea class="kx-in" name="message" rows="4" placeholder="e.g. We miss follow-ups on unpaid invoices and our CRM is out of date…" style="resize: vertical"></textarea></label>
+<button type="submit" class="kx-btn" style="cursor: pointer; border: 0; background: #2CE5FF; color: #031018; border-radius: 999px; padding: 16px; min-height: 52px; font: 600 16px Inter, sans-serif">Request my ops audit →</button>
+<span style="font-size: 12px; color: #8A96B8">We reply within one business day. No spam, ever.</span>
+</form>
+</sc-if>
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer style="border-top: 1px solid #141C33">
+<div style="max-width: 1240px; margin: 0 auto; padding: 48px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 360px">
+<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; letter-spacing: .04em">KYNETIQ</span>
+<span style="font-size: 14px; line-height: 1.6; color: #8A96B8">Managed remote operations for growing businesses. Recruited, trained and supervised in Lagos — delivering worldwide.</span>
+</div>
+<div class="kx-nav" style="display: flex; flex-wrap: wrap; gap: 48px; font-size: 14px">
+<div style="display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #8A96B8; letter-spacing: .12em">COMPANY</span><a href="#departments">Departments</a><a href="#pricing">Pricing</a><a href="#network">Careers</a></div>
+<div style="display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #8A96B8; letter-spacing: .12em">CONNECT</span><a href="mailto:hello@kynetiq.ng">hello@kynetiq.ng</a><a href="https://linkedin.com/company/kynetiq">LinkedIn</a><a href="https://instagram.com/kynetiq.ng">Instagram</a></div>
+</div>
+</div>
+<div style="max-width: 1240px; margin: 0 auto; padding: 20px 24px 40px; font-size: 12px; color: #8A96B8; font-family: 'JetBrains Mono', monospace">© 2026 Kynetiq Operations Ltd · RC 0000000 · Lagos, Nigeria</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":7400}}'>
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { svc: 0, billing: 'm', faq: 0, sent: false, ticket: '', interest: 'Staffing a department for my business' }; }
+  renderVals() {
+    const S = this.state;
+    const svcData = [
+      { code: 'D-01', name: 'Customer Experience Desk', desc: 'A trained support team that answers your customers across email, phone, WhatsApp and social — resolving complaints, logging every interaction and escalating what matters.', items: ['Inbox, call and WhatsApp coverage', 'Complaint handling and resolution', 'Ticket logging in your CRM', 'Customer satisfaction check-ins'], ideal: 'service businesses with high message volume' },
+      { code: 'D-02', name: 'Onboarding & Retention', desc: 'We guide new clients through sign-up, chase pending payments politely and win back paused, withdrawn or inactive customers before they are lost for good.', items: ['New-client onboarding calls', 'Payment reminders and follow-ups', 'Re-engagement of paused clients', 'Churn reason tracking'], ideal: 'subscription and recurring-service businesses' },
+      { code: 'D-03', name: 'Admin & Business Ops', desc: 'The everyday operational work that keeps the lights on — scheduling, documentation, data entry and coordination between your teams.', items: ['Calendar and schedule management', 'Data entry and record keeping', 'Document and SOP preparation', 'Cross-team coordination'], ideal: 'founders drowning in admin' },
+      { code: 'D-04', name: 'Growth & Outreach', desc: 'Pipeline-building done consistently: prospect research, cold and warm outreach, email campaigns, sales follow-ups and partner or referral relationships.', items: ['Lead research and list building', 'Email and call outreach campaigns', 'Sales follow-up sequences', 'Partnership and referral outreach'], ideal: 'real estate, B2B services and startups' },
+      { code: 'D-05', name: 'Education Operations', desc: 'Purpose-built for tutoring companies and schools: registrations, enrolment, tutor matching and scheduling, and clear communication with parents.', items: ['Registration and enrolment processing', 'Tutor coordination and scheduling', 'Parent communication and updates', 'Session and attendance tracking'], ideal: 'tutoring companies, schools and ed-tech' },
+      { code: 'D-06', name: 'Talent Network Management', desc: 'Already working with freelancers? We recruit, onboard, train and performance-manage them for you, so quality stays high as you grow.', items: ['Freelancer recruitment and vetting', 'Training on your tools and SOPs', 'Performance monitoring and QA', 'Shift and workload planning'], ideal: 'businesses scaling a remote workforce' },
+      { code: 'D-07', name: 'Ops Intelligence', desc: 'Clean data and sharp reporting. We keep your CRM accurate, build the weekly management reports and spot the process gaps that leak revenue.', items: ['CRM clean-up and maintenance', 'Weekly management reports', 'Pipeline and conversion tracking', 'Process improvement recommendations'], ideal: 'leaders who need visibility fast' }
+    ];
+    const services = svcData.map((s, i) => ({ ...s, pick: () => this.setState({ svc: i }), fg: i === S.svc ? '#031018' : '#AEB8D6', bg: i === S.svc ? '#2CE5FF' : '#0A0F1C', bd: i === S.svc ? '#2CE5FF' : '#1E2A47' }));
+    const q = S.billing === 'q';
+    const fmt = (n) => '₦' + Math.round(q ? n * 0.9 : n).toLocaleString('en-NG');
+    const plans = [
+      { name: 'Spark Pod', tag: 'One dedicated operator for a single department. Perfect first hand-off.', price: fmt(250000), unit: '/ month', hot: false, feats: ['1 trained operator · 20 hrs/week', '1 department of your choice', 'Supervised by a Kynetiq ops lead', 'Weekly activity report', 'Replacement guarantee'], cta: 'Start with Spark', bd: '#1E2A47', btnFg: '#2CE5FF', btnBg: 'transparent' },
+      { name: 'Flux Pod', tag: 'A small managed team running several functions side by side.', price: fmt(650000), unit: '/ month', hot: true, feats: ['2–3 operators · full-time coverage', 'Up to 3 departments', 'Dedicated ops lead + QA reviews', 'CRM management included', 'Bi-weekly strategy review'], cta: 'Deploy Flux', bd: '#2CE5FF', btnFg: '#031018', btnBg: '#2CE5FF' },
+      { name: 'Core Command', tag: 'Your complete outsourced operations department.', price: 'Custom', unit: 'tailored scope', hot: false, feats: ['4+ operators across all 7 departments', 'Service-level agreements', 'Custom dashboards and reporting', 'Monthly management review', 'Priority recruitment'], cta: 'Talk to sales', bd: '#1E2A47', btnFg: '#2CE5FF', btnBg: 'transparent' }
+    ];
+    const faqData = [
+      ['How is Kynetiq different from hiring a freelancer?', 'A freelancer is one person you have to find, train and manage. Kynetiq gives you a supervised team: we recruit, train, monitor quality and replace operators when needed, and you deal with one accountable ops lead.'],
+      ['How fast can my team start?', 'Most pods go live within 7–10 working days of signing: discovery in week one, then operator matching and training on your systems.'],
+      ['Do my operators work only for me?', 'On Flux and Core Command pods, yes — your operators are dedicated to your account. Spark operators are dedicated for their contracted hours.'],
+      ['What tools do you work with?', 'Whatever you already use — HubSpot, Zoho, Google Workspace, WhatsApp Business, Trello, Notion, spreadsheets and most CRMs. No new software required.'],
+      ['How do you protect my data?', 'Every operator signs an NDA and confidentiality agreement, works from role-based access you control, and is offboarded the same day a contract ends.'],
+      ['Can I cancel or change my pod?', 'Yes. Pods run month to month (or quarterly at a discount). Scale up, down or switch departments with 14 days’ notice.']
+    ];
+    const faqs = faqData.map((f, i) => ({ q: f[0], a: f[1], open: S.faq === i, sign: S.faq === i ? '−' : '+', bd: S.faq === i ? '#2CE5FF' : '#1E2A47', toggle: () => this.setState({ faq: S.faq === i ? -1 : i }) }));
+    return {
+      tasks: [
+        { name: 'Payment follow-ups', meta: 'Onboarding & Retention · 14 accounts', status: 'DONE', fg: '#7DFFB0', bg: 'rgba(125,255,176,.1)' },
+        { name: 'Lead outreach · batch 22', meta: 'Growth & Outreach · email + calls', status: 'RUNNING', fg: '#2CE5FF', bg: 'rgba(44,229,255,.1)' },
+        { name: 'Paused-client reactivation', meta: 'Retention campaign · 31 contacts', status: 'QUEUED', fg: '#C3B6FF', bg: 'rgba(157,140,255,.12)' },
+        { name: 'Weekly management report', meta: 'Ops Intelligence · due Friday', status: 'SCHEDULED', fg: '#FFC978', bg: 'rgba(255,201,120,.1)' }
+      ],
+      bars: [38, 52, 46, 70, 64, 88, 74].map((h, i) => ({ h: h + '%', o: i === 5 ? 1 : 0.45 })),
+      services, active: svcData[S.svc],
+      steps: [
+        { n: '01', tag: 'DIAGNOSE', title: 'Ops audit', body: 'A free 30-minute session to map where work is leaking — missed follow-ups, slow replies, messy records.' },
+        { n: '02', tag: 'ASSEMBLE', title: 'Match your team', body: 'We select vetted operators from the Kynetiq network whose skills fit your departments and hours.' },
+        { n: '03', tag: 'CALIBRATE', title: 'Train on your playbook', body: 'Operators learn your SOPs, tone of voice and tools before they touch a single customer.' },
+        { n: '04', tag: 'RUN & REPORT', title: 'Manage and improve', body: 'Your ops lead supervises daily, runs quality checks and sends weekly reports with clear next steps.' }
+      ],
+      plans,
+      mFg: q ? '#AEB8D6' : '#031018', mBg: q ? 'transparent' : '#2CE5FF',
+      qFg: q ? '#031018' : '#AEB8D6', qBg: q ? '#2CE5FF' : 'transparent',
+      setMonthly: () => this.setState({ billing: 'm' }),
+      setQuarterly: () => this.setState({ billing: 'q' }),
+      industries: ['Education & tutoring', 'Real estate & property', 'Health & recovery services', 'E-commerce & retail', 'Professional services', 'Startups & SMEs'],
+      perks: [
+        { t: 'Paid on time', d: 'Fixed monthly pay, never chasing clients for money.' },
+        { t: 'Real training', d: 'CRM, customer service and sales follow-up bootcamps.' },
+        { t: 'Steady clients', d: 'We bring the work — you focus on doing it well.' },
+        { t: 'Grow into a lead', d: 'Top performers move up to ops lead roles.' }
+      ],
+      faqs,
+      sent: S.sent, notSent: !S.sent, ticket: S.ticket, interest: S.interest,
+      pickInterest: (e) => this.setState({ interest: e.target.value }),
+      applyTalent: () => this.setState({ interest: 'Joining the Kynetiq talent network', sent: false }),
+      submit: (e) => { e.preventDefault(); this.setState({ sent: true, ticket: 'KYN-' + Math.floor(1000 + Math.random() * 9000) }); },
+      reset: () => this.setState({ sent: false })
+    };
+  }
+}
+</script>
+</body>
+</html>
