@@ -1,0 +1,14 @@
+:root {
+  --gd-ink: #0B0D12;
+  --gd-electric: #102BFF;
+  --gd-ivory: #FFF9EC;
+  --gd-white: #FFFFFF;
+  --gd-midnight: #071952;
+  --gd-mist: #DCE6FF;
+  --gd-sky: #799BFF;
+  --gd-pulse: linear-gradient(135deg, #071952, #102BFF);
+  --gd-daybreak: linear-gradient(135deg, #DCE6FF, #FFF9EC);
+  --gd-current: linear-gradient(135deg, #102BFF, #0B0D12);
+  --gd-body: "DM Sans", sans-serif;
+  --gd-label: "DM Mono", monospace;
+}

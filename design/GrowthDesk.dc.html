@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>GrowthDesk — From first contact to lasting growth</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=DM+Mono:wght@400;500&display=swap">
+<style>
+body{margin:0;background:#FFF9EC}
+html{scroll-behavior:smooth}
+a{color:#102BFF}a:hover{color:#071952}
+.gd-btn{transition:transform .15s,box-shadow .15s}.gd-btn:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(16,43,255,.28)}
+.gd-card{transition:border-color .2s,transform .2s}.gd-card:hover{border-color:#102BFF !important;transform:translateY(-3px)}
+.gd-nav a{color:#0B0D12;text-decoration:none}.gd-nav a:hover{color:#102BFF}
+.gd-foot a{color:#DCE6FF;text-decoration:none}.gd-foot a:hover{color:#FFFFFF}
+.gd-pulse{animation:gdp 1.6s ease-in-out infinite}@keyframes gdp{0%,100%{opacity:1}50%{opacity:.3}}
+.gd-in{width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #C9D3EE;color:#0B0D12;border-radius:10px;padding:14px 16px;font:15px 'DM Sans',system-ui,sans-serif;outline:none}
+.gd-in:focus{border-color:#102BFF;box-shadow:0 0 0 3px rgba(16,43,255,.15)}
+</style>
+</helmet>
+<div style="font-family: 'DM Sans', system-ui, sans-serif; color: #0B0D12; background: #FFF9EC; min-height: 100vh">
+
+<!-- NAV -->
+<header style="position: sticky; top: 0; z-index: 20; background: rgba(255,249,236,.92); backdrop-filter: blur(12px); border-bottom: 1px solid #EDE5D2">
+<div style="max-width: 1240px; margin: 0 auto; padding: 16px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="#top" aria-label="GrowthDesk home" style="display: flex; align-items: center"><img src="/_blob/e930caa29983b25c437ffbe3cec91b01" alt="GrowthDesk" style="height: 36px; width: auto; display: block"></a>
+<nav class="gd-nav" style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 15px; font-weight: 500">
+<a href="#services">Services</a>
+<a href="#process">How it works</a>
+<a href="#pricing">Pricing</a>
+<a href="#network">Careers</a>
+<a href="#faq">FAQ</a>
+</nav>
+<a href="#contact" class="gd-btn" style="background: #102BFF; color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 15px; padding: 12px 22px; border-radius: 999px">Book a call</a>
+</div>
+</header>
+
+<!-- HERO -->
+<section id="top" style="position: relative; overflow: hidden; background: linear-gradient(135deg, #071952, #102BFF); color: #FFFFFF">
+<img src="/_blob/6c588317ec1b1c1cb4500806079ee2ba" alt="" aria-hidden="true" style="position: absolute; right: -120px; bottom: -160px; width: 620px; height: auto; opacity: .07">
+<div style="position: relative; max-width: 1240px; margin: 0 auto; padding: 104px 24px 112px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+<div style="flex: 1 1 540px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+<span style="font-family: 'DM Mono', monospace; font-size: 13px; letter-spacing: .08em; color: #DCE6FF">01 / OUTREACH + 02 / CLIENT SUPPORT</span>
+<h1 style="margin: 0; font-weight: 700; font-size: clamp(44px, 6vw, 80px); line-height: 1.02; letter-spacing: -.03em; text-wrap: balance">From first contact to lasting growth.</h1>
+<p style="margin: 0; font-size: 20px; line-height: 1.6; color: #DCE6FF; max-width: 580px; text-wrap: pretty">GrowthDesk helps AI, blockchain and technology teams find potential clients and support them after the sale. We recruit, train and manage the people who do both, so every prospect has a named contact and a clear next step.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px">
+<a href="#contact" class="gd-btn" style="background: #FFFFFF; color: #071952; text-decoration: none; font-weight: 700; font-size: 16px; padding: 16px 28px; border-radius: 999px">Start a conversation</a>
+<a href="#services" style="border: 1px solid rgba(255,255,255,.5); color: #FFFFFF; text-decoration: none; font-weight: 500; font-size: 16px; padding: 16px 28px; border-radius: 999px">See our services</a>
+</div>
+<span style="font-family: 'DM Mono', monospace; font-size: 12px; letter-spacing: .06em; color: #DCE6FF">HQ ABUJA · TEAMS ACROSS TIME ZONES · BILLED IN YOUR CURRENCY</span>
+</div>
+
+<!-- desk panel -->
+<div style="flex: 1 1 420px; min-width: 0; background: #FFF9EC; color: #0B0D12; border-radius: 20px; box-shadow: 0 40px 100px rgba(7,25,82,.45); overflow: hidden">
+<div style="display: flex; justify-content: space-between; align-items: center; padding: 18px 22px; border-bottom: 1px solid #EDE5D2; font-family: 'DM Mono', monospace; font-size: 12px; color: #4A4F5C">
+<span>GROWTHDESK / TODAY</span>
+<span style="display: flex; align-items: center; gap: 8px; color: #102BFF"><span class="gd-pulse" style="width: 7px; height: 7px; border-radius: 50%; background: #102BFF"></span>TEAM ONLINE</span>
+</div>
+<div style="padding: 20px 22px; display: flex; flex-direction: column; gap: 10px">
+<sc-for list="{{tasks}}" as="t" hint-placeholder-count="4">
+<div style="display: flex; flex-direction: column; gap: 6px; padding: 14px 16px; background: #FFFFFF; border: 1px solid #EDE5D2; border-radius: 12px">
+<div style="display: flex; justify-content: space-between; gap: 12px; align-items: center">
+<span style="font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: .06em; color: #102BFF">{{t.link}}</span>
+<span style="font-family: 'DM Mono', monospace; font-size: 11px; padding: 4px 8px; border-radius: 5px; color: {{t.fg}}; background: {{t.bg}}">{{t.status}}</span>
+</div>
+<span style="font-size: 15px; line-height: 1.45">{{t.text}}</span>
+</div>
+</sc-for>
+</div>
+</div>
+</div>
+</section>
+
+<!-- TWO LINKS -->
+<section style="max-width: 1240px; margin: 0 auto; padding: 104px 24px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 760px">
+<span style="font-family: 'DM Mono', monospace; font-size: 13px; letter-spacing: .06em; color: #102BFF">HOW WE THINK</span>
+<h2 style="margin: 0; font-size: clamp(34px, 4.4vw, 54px); line-height: 1.06; letter-spacing: -.025em">One relationship, two links.</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #4A4F5C">Most teams hand a new client from sales to support and hope nothing falls through. We run both sides, with one team and one record, so the handoff never drops.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 20px">
+<div style="padding: 40px; border-radius: 20px; background: #0B0D12; color: #FFFFFF; display: flex; flex-direction: column; gap: 16px">
+<span style="font-family: 'DM Mono', monospace; font-size: 13px; color: #799BFF">01 / OUTREACH</span>
+<h3 style="margin: 0; font-size: 30px; letter-spacing: -.02em">The first conversation</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.65; color: #DCE6FF">It starts with a person, a specific need and a reason to get in touch. We research your market, reach out with a message worth answering and follow up until there's a booked call.</p>
+<p style="margin: 0; padding-top: 16px; border-top: 1px solid #2A2E3A; font-size: 15px; line-height: 1.6; font-style: italic; color: #FFFFFF">“I saw your new API launch. Who handles questions from developers trying the product for the first time?”</p>
+</div>
+<div style="padding: 40px; border-radius: 20px; background: #102BFF; color: #FFFFFF; display: flex; flex-direction: column; gap: 16px">
+<span style="font-family: 'DM Mono', monospace; font-size: 13px; color: #DCE6FF">02 / CLIENT SUPPORT</span>
+<h3 style="margin: 0; font-size: 30px; letter-spacing: -.02em">The follow-up</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.65; color: #FFFFFF">Once they sign, the same team helps them get set up, answers their questions and checks in before small problems become cancellations.</p>
+<p style="margin: 0; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.3); font-size: 15px; line-height: 1.6; font-style: italic; color: #FFFFFF">“I can see where the setup stalled. I'll check the import log and send you an update by 3 pm.”</p>
+</div>
+</div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" style="background: linear-gradient(135deg, #DCE6FF, #FFF9EC); border-top: 1px solid #EDE5D2; border-bottom: 1px solid #EDE5D2">
+<div style="max-width: 1240px; margin: 0 auto; padding: 104px 24px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 760px">
+<span style="font-family: 'DM Mono', monospace; font-size: 13px; letter-spacing: .06em; color: #102BFF">SERVICES</span>
+<h2 style="margin: 0; font-size: clamp(34px, 4.4vw, 54px); line-height: 1.06; letter-spacing: -.025em">Pick the work you want off your plate.</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #4A4F5C">Choose a service to see what your GrowthDesk team handles each week.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 32px; align-items: stretch">
+<div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
+<sc-for list="{{services}}" as="s" hint-placeholder-count="7">
+<button onClick="{{s.pick}}" style="display: flex; align-items: center; justify-content: space-between; gap: 14px; text-align: left; cursor: pointer; padding: 16px 18px; min-height: 56px; border-radius: 12px; font: 500 16px 'DM Sans', system-ui, sans-serif; color: {{s.fg}}; background: {{s.bg}}; border: 1px solid {{s.bd}}">
+<span>{{s.name}}</span>
+<span style="font-family: 'DM Mono', monospace; font-size: 11px; opacity: .85">{{s.group}}</span>
+</button>
+</sc-for>
+</div>
+<div style="flex: 2 1 520px; min-width: 0; padding: 40px; border-radius: 20px; background: #FFFFFF; border: 1px solid #C9D3EE; display: flex; flex-direction: column; gap: 22px; box-shadow: 0 20px 60px rgba(7,25,82,.08)">
+<span style="font-family: 'DM Mono', monospace; font-size: 13px; color: #102BFF">{{active.label}}</span>
+<h3 style="margin: 0; font-size: 34px; letter-spacing: -.02em">{{active.name}}</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.65; color: #4A4F5C">{{active.desc}}</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr)); gap: 12px">
+<sc-for list="{{active.items}}" as="it" hint-placeholder-count="4">
+<div style="display: flex; gap: 12px; align-items: flex-start; padding: 14px; border-radius: 10px; background: #FFF9EC; border: 1px solid #EDE5D2">
+<svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" style="flex: none; margin-top: 2px"><path d="M3 9.5 7 13l8-8" fill="none" stroke="#102BFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<span style="font-size: 15px; line-height: 1.5">{{it}}</span>
+</div>
+</sc-for>
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; padding-top: 20px; border-top: 1px solid #EDE5D2">
+<span style="font-size: 15px; color: #4A4F5C"><strong style="color: #0B0D12">Good fit if:</strong> {{active.ideal}}</span>
+<a href="#contact" style="font-weight: 700; font-size: 15px; text-decoration: none">Ask about this service →</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- WHO -->
+<section style="max-width: 1240px; margin: 0 auto; padding: 88px 24px; display: flex; flex-wrap: wrap; gap: 40px; align-items: center; justify-content: space-between">
+<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<span style="font-family: 'DM Mono', monospace; font-size: 13px; letter-spacing: .06em; color: #102BFF">WHO WE WORK WITH</span>
+<h2 style="margin: 0; font-size: clamp(30px, 3.6vw, 42px); line-height: 1.1; letter-spacing: -.02em">Technology teams selling to the world.</h2>
+</div>
+<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-wrap: wrap; gap: 10px">
+<sc-for list="{{industries}}" as="ind" hint-placeholder-count="6">
+<span style="padding: 12px 20px; border: 1px solid #C9D3EE; border-radius: 999px; font-size: 15px; background: #FFFFFF">{{ind}}</span>
+</sc-for>
+</div>
+</section>
+
+<!-- PROCESS -->
+<section id="process" style="background: #071952; color: #FFFFFF">
+<div style="max-width: 1240px; margin: 0 auto; padding: 104px 24px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 760px">
+<span style="font-family: 'DM Mono', monospace; font-size: 13px; letter-spacing: .06em; color: #799BFF">HOW IT WORKS</span>
+<h2 style="margin: 0; font-size: clamp(34px, 4.4vw, 54px); line-height: 1.06; letter-spacing: -.025em">Four steps from first call to a working team.</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 16px">
+<sc-for list="{{steps}}" as="st" hint-placeholder-count="4">
+<div style="padding: 28px; border: 1px solid #1E3576; border-radius: 16px; background: rgba(255,255,255,.03); display: flex; flex-direction: column; gap: 12px">
+<span style="font-family: 'DM Mono', monospace; font-size: 13px; color: #799BFF">{{st.n}}</span>
+<h3 style="margin: 0; font-size: 22px">{{st.title}}</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #DCE6FF">{{st.body}}</p>
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing" style="max-width: 1240px; margin: 0 auto; padding: 104px 24px; display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 760px">
+<span style="font-family: 'DM Mono', monospace; font-size: 13px; letter-spacing: .06em; color: #102BFF">PRICING</span>
+<h2 style="margin: 0; font-size: clamp(34px, 4.4vw, 54px); line-height: 1.06; letter-spacing: -.025em">One monthly fee, in your currency.</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #4A4F5C">No recruitment fees and no payroll to run. Choose your currency and billing period.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center">
+<div role="group" aria-label="Currency" style="display: flex; flex-wrap: wrap; gap: 6px">
+<sc-for list="{{currencies}}" as="c" hint-placeholder-count="6">
+<button onClick="{{c.pick}}" aria-pressed="{{c.on}}" style="cursor: pointer; min-height: 44px; min-width: 64px; padding: 10px 16px; border-radius: 10px; font: 500 14px 'DM Mono', monospace; color: {{c.fg}}; background: {{c.bg}}; border: 1px solid {{c.bd}}">{{c.code}}</button>
+</sc-for>
+</div>
+<div role="group" aria-label="Billing period" style="display: flex; gap: 4px; padding: 4px; border: 1px solid #C9D3EE; border-radius: 999px; background: #FFFFFF">
+<button onClick="{{setMonthly}}" style="cursor: pointer; border: 0; border-radius: 999px; padding: 10px 20px; min-height: 44px; font: 700 14px 'DM Sans', sans-serif; color: {{mFg}}; background: {{mBg}}">Monthly</button>
+<button onClick="{{setQuarterly}}" style="cursor: pointer; border: 0; border-radius: 999px; padding: 10px 20px; min-height: 44px; font: 700 14px 'DM Sans', sans-serif; color: {{qFg}}; background: {{qBg}}">Quarterly · save 10%</button>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 20px">
+<sc-for list="{{plans}}" as="p" hint-placeholder-count="3">
+<div style="padding: 36px; border-radius: 20px; display: flex; flex-direction: column; gap: 20px; background: {{p.bg}}; color: {{p.fg}}; border: 1px solid {{p.bd}}">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px">
+<span style="font-family: 'DM Mono', monospace; font-size: 13px; color: {{p.labelFg}}">{{p.label}}</span>
+<sc-if value="{{p.hot}}" hint-placeholder-val="{{false}}"><span style="font-family: 'DM Mono', monospace; font-size: 11px; color: #102BFF; background: #FFFFFF; padding: 5px 10px; border-radius: 5px">MOST POPULAR</span></sc-if>
+</div>
+<h3 style="margin: 0; font-size: 28px; letter-spacing: -.02em">{{p.name}}</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: {{p.subFg}}">{{p.tag}}</p>
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px">
+<span style="font-size: 44px; font-weight: 700; letter-spacing: -.02em">{{p.price}}</span>
+<span style="font-size: 14px; color: {{p.subFg}}">{{p.unit}}</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px; flex: 1">
+<sc-for list="{{p.feats}}" as="f" hint-placeholder-count="5">
+<div style="display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.5">
+<svg width="16" height="16" viewBox="0 0 18 18" aria-hidden="true" style="flex: none; margin-top: 4px"><path d="M3 9.5 7 13l8-8" fill="none" stroke="{{p.tick}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>{{f}}
+</div>
+</sc-for>
+</div>
+<a href="#contact" class="gd-btn" style="text-align: center; text-decoration: none; font-weight: 700; font-size: 15px; padding: 15px; border-radius: 999px; color: {{p.btnFg}}; background: {{p.btnBg}}">{{p.cta}}</a>
+</div>
+</sc-for>
+</div>
+<p style="margin: 0; font-size: 14px; color: #4A4F5C">Prices shown in {{curName}}, excluding local taxes. We invoice in USD, GBP, EUR, CAD, AED and NGN.</p>
+</section>
+
+<!-- FOUNDER -->
+<section style="background: #FFFFFF; border-top: 1px solid #EDE5D2; border-bottom: 1px solid #EDE5D2">
+<div style="max-width: 1040px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 28px">
+<span style="font-family: 'DM Mono', monospace; font-size: 13px; letter-spacing: .06em; color: #102BFF">FROM OUR FOUNDER</span>
+<p style="margin: 0; font-size: clamp(22px, 2.6vw, 30px); line-height: 1.45; letter-spacing: -.01em; font-weight: 500">“I've worked both links. I've followed up on payments, onboarded new clients, won back paused accounts and written the weekly reports management relied on. I've also run lead generation and partnership outreach. GrowthDesk puts both jobs in one team, so your clients always know who to talk to next.”</p>
+<div style="display: flex; align-items: center; gap: 14px">
+<div style="width: 52px; height: 52px; border-radius: 50%; background: #102BFF; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 20px">R</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<span style="font-weight: 700; font-size: 16px">Rachel</span>
+<span style="font-size: 14px; color: #4A4F5C">Founder &amp; CEO, GrowthDesk</span>
+</div>
+</div>
+</div>
+</section>
+
+<!-- NETWORK -->
+<section id="network" style="max-width: 1240px; margin: 0 auto; padding: 104px 24px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+<span style="font-family: 'DM Mono', monospace; font-size: 13px; letter-spacing: .06em; color: #102BFF">CAREERS</span>
+<h2 style="margin: 0; font-size: clamp(34px, 4.4vw, 54px); line-height: 1.06; letter-spacing: -.025em">Do outreach or support work remotely? Work with us.</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #4A4F5C">We hire sales development reps, customer support specialists, onboarding coordinators and CRM specialists, wherever they live. We bring the clients and the training, and we pay on time.</p>
+<a href="#contact" onClick="{{applyTalent}}" class="gd-btn" style="align-self: flex-start; background: #102BFF; color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 15px; padding: 15px 26px; border-radius: 999px">Apply to join the team</a>
+</div>
+<div style="flex: 1 1 420px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 12px">
+<sc-for list="{{perks}}" as="pk" hint-placeholder-count="4">
+<div class="gd-card" style="padding: 22px; border: 1px solid #C9D3EE; border-radius: 14px; background: #FFFFFF; display: flex; flex-direction: column; gap: 8px">
+<span style="font-family: 'DM Mono', monospace; font-size: 12px; color: #102BFF">{{pk.n}}</span>
+<span style="font-size: 18px; font-weight: 700">{{pk.t}}</span>
+<span style="font-size: 15px; line-height: 1.5; color: #4A4F5C">{{pk.d}}</span>
+</div>
+</sc-for>
+</div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" style="background: linear-gradient(135deg, #DCE6FF, #FFF9EC); border-top: 1px solid #EDE5D2">
+<div style="max-width: 900px; margin: 0 auto; padding: 104px 24px; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<span style="font-family: 'DM Mono', monospace; font-size: 13px; letter-spacing: .06em; color: #102BFF">FAQ</span>
+<h2 style="margin: 0; font-size: clamp(34px, 4.4vw, 54px); line-height: 1.06; letter-spacing: -.025em">Questions we hear a lot.</h2>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<sc-for list="{{faqs}}" as="q" hint-placeholder-count="6">
+<div style="border: 1px solid {{q.bd}}; border-radius: 14px; background: #FFFFFF">
+<button onClick="{{q.toggle}}" aria-expanded="{{q.open}}" style="width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 16px; text-align: left; cursor: pointer; background: transparent; border: 0; padding: 22px 24px; min-height: 64px; font: 700 18px 'DM Sans', sans-serif; color: #0B0D12">
+<span>{{q.q}}</span>
+<span style="font-family: 'DM Mono', monospace; font-size: 22px; color: #102BFF">{{q.sign}}</span>
+</button>
+<sc-if value="{{q.open}}" hint-placeholder-val="{{false}}">
+<p style="margin: 0; padding: 0 24px 24px; font-size: 16px; line-height: 1.65; color: #4A4F5C">{{q.a}}</p>
+</sc-if>
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" style="max-width: 1240px; margin: 0 auto; padding: 104px 24px; display: flex; flex-wrap: wrap; gap: 48px">
+<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<span style="font-family: 'DM Mono', monospace; font-size: 13px; letter-spacing: .06em; color: #102BFF">CONTACT</span>
+<h2 style="margin: 0; font-size: clamp(34px, 4.4vw, 54px); line-height: 1.06; letter-spacing: -.025em">Start a conversation.</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #4A4F5C">Tell us who you sell to and where follow-up slips. We'll reply with one question and a time for a 30-minute call.</p>
+<div style="display: flex; flex-direction: column; gap: 14px; font-size: 16px">
+<a href="mailto:hello@growthdesk.io" style="display: flex; gap: 14px; align-items: center; text-decoration: none; color: #0B0D12"><span style="font-family: 'DM Mono', monospace; font-size: 12px; color: #4A4F5C; width: 84px">EMAIL</span>hello@growthdesk.io</a>
+<a href="tel:+2349025550147" style="display: flex; gap: 14px; align-items: center; text-decoration: none; color: #0B0D12"><span style="font-family: 'DM Mono', monospace; font-size: 12px; color: #4A4F5C; width: 84px">PHONE</span>+234 902 555 0147</a>
+<a href="https://wa.me/2349025550147" style="display: flex; gap: 14px; align-items: center; text-decoration: none; color: #0B0D12"><span style="font-family: 'DM Mono', monospace; font-size: 12px; color: #4A4F5C; width: 84px">WHATSAPP</span>+234 902 555 0147</a>
+<div style="display: flex; gap: 14px; align-items: flex-start"><span style="font-family: 'DM Mono', monospace; font-size: 12px; color: #4A4F5C; width: 84px; flex: none; padding-top: 4px">HQ</span><span>Plot 1124, Aminu Kano Crescent, Wuse 2, Abuja, Nigeria</span></div>
+<div style="display: flex; gap: 14px; align-items: flex-start"><span style="font-family: 'DM Mono', monospace; font-size: 12px; color: #4A4F5C; width: 84px; flex: none; padding-top: 4px">HOURS</span><span>Office Mon–Fri, 08:00–18:00 WAT. Client teams work your business hours, in your time zone.</span></div>
+</div>
+</div>
+
+<div style="flex: 1 1 520px; min-width: 0; padding: 36px; border-radius: 20px; border: 1px solid #C9D3EE; background: #FFFFFF; box-shadow: 0 20px 60px rgba(7,25,82,.06)">
+<sc-if value="{{sent}}" hint-placeholder-val="{{false}}">
+<div style="display: flex; flex-direction: column; gap: 18px; align-items: flex-start; padding: 24px 0">
+<span style="font-family: 'DM Mono', monospace; font-size: 13px; color: #102BFF">RECEIVED · {{ticket}}</span>
+<h3 style="margin: 0; font-size: 30px; letter-spacing: -.02em">Thanks, your message is with us.</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A4F5C">A GrowthDesk lead will reply within one business day with a question about your goals and a suggested call time. Your reference is {{ticket}}.</p>
+<button onClick="{{reset}}" style="cursor: pointer; background: transparent; border: 1px solid #C9D3EE; color: #0B0D12; border-radius: 999px; padding: 12px 22px; min-height: 44px; font: 500 15px 'DM Sans', sans-serif">Send another message</button>
+</div>
+</sc-if>
+<sc-if value="{{notSent}}" hint-placeholder-val="{{true}}">
+<form onSubmit="{{submit}}" style="display: flex; flex-direction: column; gap: 18px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 16px">
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 500">Full name<input class="gd-in" name="name" required placeholder="Your name"></label>
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 500">Company<input class="gd-in" name="company" placeholder="Company name"></label>
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 500">Work email<input class="gd-in" type="email" name="email" required placeholder="you@company.com"></label>
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 500">Country<input class="gd-in" name="country" placeholder="Where your team is based"></label>
+</div>
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 500">I'm interested in
+<select class="gd-in" name="interest" value="{{interest}}" onChange="{{pickInterest}}">
+<option>Outreach: finding and booking new clients</option>
+<option>Client support: onboarding and retention</option>
+<option>Both links: a full GrowthDesk team</option>
+<option>Joining the GrowthDesk team</option>
+</select>
+</label>
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 500">Where does follow-up slip today?<textarea class="gd-in" name="message" rows="4" placeholder="e.g. Demo requests wait two days for a reply, and new users stall during setup." style="resize: vertical"></textarea></label>
+<button type="submit" class="gd-btn" style="cursor: pointer; border: 0; background: #102BFF; color: #FFFFFF; border-radius: 999px; padding: 16px; min-height: 52px; font: 700 16px 'DM Sans', sans-serif">Send message</button>
+</form>
+</sc-if>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer style="background: #0B0D12; color: #FFFFFF">
+<div style="max-width: 1240px; margin: 0 auto; padding: 56px 24px 32px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 16px; max-width: 380px">
+<img src="/_blob/5e692bb2c401b383c4edbc6b7fa2e0f2" alt="GrowthDesk" style="height: 34px; width: auto; align-self: flex-start">
+<span style="font-size: 15px; line-height: 1.6; color: #DCE6FF">Outreach and client support teams for AI, blockchain and technology companies. Headquartered in Abuja, working with clients worldwide.</span>
+</div>
+<div class="gd-foot" style="display: flex; flex-wrap: wrap; gap: 56px; font-size: 15px">
+<div style="display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'DM Mono', monospace; font-size: 12px; color: #799BFF">COMPANY</span><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#network">Careers</a></div>
+<div style="display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'DM Mono', monospace; font-size: 12px; color: #799BFF">CONNECT</span><a href="mailto:hello@growthdesk.io">hello@growthdesk.io</a><a href="https://linkedin.com/company/growthdesk">LinkedIn</a><a href="https://x.com/growthdesk">X</a></div>
+</div>
+</div>
+<div style="max-width: 1240px; margin: 0 auto; padding: 20px 24px 40px; border-top: 1px solid #2A2E3A; font-family: 'DM Mono', monospace; font-size: 12px; color: #DCE6FF">© 2026 GrowthDesk · Abuja, Nigeria · Serving teams worldwide</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":7700}}'>
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { svc: 0, billing: 'm', cur: 'USD', faq: 0, sent: false, ticket: '', interest: 'Outreach: finding and booking new clients' }; }
+  renderVals() {
+    const S = this.state;
+    const svcData = [
+      { group: '01', label: '01 / OUTREACH', name: 'Lead research', desc: 'We build lists of companies and people who match your ideal customer, with a specific reason to contact each one: a launch, a funding round, a new hire, a public question.', items: ['Ideal-customer profiles and target lists', 'Contact research and verification', 'A trigger noted for every lead', 'Clean imports into your CRM'], ideal: 'your sales team spends more time searching than talking' },
+      { group: '01', label: '01 / OUTREACH', name: 'Outreach and demo booking', desc: 'Personal email, LinkedIn and call outreach written for each prospect, followed up on a schedule until they book a call or say no.', items: ['Written sequences in your voice', 'Multichannel follow-up', 'Demo booking into your calendar', 'Replies handled the same day'], ideal: 'you have a product people want but too few conversations' },
+      { group: '01', label: '01 / OUTREACH', name: 'Partnerships and communities', desc: 'We find integration partners, resellers, communities and events that reach your buyers, then open and keep up those relationships.', items: ['Partner and reseller research', 'Community and event outreach', 'Referral programme follow-up', 'Partner status reports'], ideal: 'growth depends on ecosystems, not only direct sales' },
+      { group: '02', label: '02 / CLIENT SUPPORT', name: 'Support desk', desc: 'A trained team answering your customers by email, chat and community channels, logging every ticket and escalating the right issues to your engineers.', items: ['Email, chat and Discord or Telegram support', 'Ticket triage and escalation', 'Help-centre article updates', 'Coverage in your customers’ time zones'], ideal: 'your engineers are answering support questions' },
+      { group: '02', label: '02 / CLIENT SUPPORT', name: 'Onboarding and activation', desc: 'We walk new clients through setup, spot where they get stuck and check in until they reach their first result with your product.', items: ['Welcome and kickoff calls', 'Setup walkthroughs and check-ins', 'Stalled-account alerts', 'Activation tracking'], ideal: 'new sign-ups go quiet after the first week' },
+      { group: '02', label: '02 / CLIENT SUPPORT', name: 'Retention and win-back', desc: 'Renewal reminders, payment follow-ups and personal outreach to paused or cancelled clients, with the reasons they left recorded for your team.', items: ['Renewal and payment follow-ups', 'Win-back campaigns for paused clients', 'Cancellation reason tracking', 'Health checks on key accounts'], ideal: 'you lose clients you could have kept' },
+      { group: '01+02', label: 'BEHIND BOTH LINKS', name: 'CRM and reporting', desc: 'We keep one accurate record from first contact to renewal, and send a weekly report your leadership team can read in five minutes.', items: ['CRM set-up and clean-up', 'Pipeline and conversion tracking', 'Weekly management report', 'Process recommendations'], ideal: 'nobody trusts the numbers in your CRM' }
+    ];
+    const services = svcData.map((s, i) => ({ ...s, pick: () => this.setState({ svc: i }), fg: i === S.svc ? '#FFFFFF' : '#0B0D12', bg: i === S.svc ? '#102BFF' : '#FFFFFF', bd: i === S.svc ? '#102BFF' : '#C9D3EE' }));
+    const CUR = {
+      USD: { name: 'US dollars', p: [690, 1790], step: 10 },
+      GBP: { name: 'British pounds', p: [549, 1429], step: 10 },
+      EUR: { name: 'euros', p: [639, 1649], step: 10 },
+      CAD: { name: 'Canadian dollars', p: [949, 2449], step: 10 },
+      AED: { name: 'UAE dirhams', p: [2529, 6569], step: 10 },
+      NGN: { name: 'Nigerian naira', p: [450000, 1150000], step: 5000 }
+    };
+    const c = CUR[S.cur];
+    const q = S.billing === 'q';
+    const fmt = (n) => { const v = q ? Math.round(n * 0.9 / c.step) * c.step : n; return new Intl.NumberFormat('en', { style: 'currency', currency: S.cur, currencyDisplay: 'narrowSymbol', maximumFractionDigits: 0 }).format(v); };
+    const currencies = Object.keys(CUR).map((k) => ({ code: k, on: k === S.cur ? 'true' : 'false', pick: () => this.setState({ cur: k }), fg: k === S.cur ? '#FFFFFF' : '#0B0D12', bg: k === S.cur ? '#0B0D12' : '#FFFFFF', bd: k === S.cur ? '#0B0D12' : '#C9D3EE' }));
+    const light = { bg: '#FFFFFF', fg: '#0B0D12', bd: '#C9D3EE', subFg: '#4A4F5C', labelFg: '#102BFF', tick: '#102BFF', btnFg: '#FFFFFF', btnBg: '#102BFF' };
+    const unit = q ? '/ month, billed quarterly' : '/ month';
+    const plans = [
+      { ...light, label: '01 OR 02', name: 'One Link', tag: 'One trained specialist on outreach or client support.', price: fmt(c.p[0]), unit, hot: false, feats: ['1 specialist, 20 hours a week', 'Outreach or support, your choice', 'Managed by a GrowthDesk lead', 'Weekly report', 'Free replacement if it isn’t a fit'], cta: 'Start with One Link' },
+      { bg: '#102BFF', fg: '#FFFFFF', bd: '#102BFF', subFg: '#DCE6FF', labelFg: '#DCE6FF', tick: '#FFFFFF', btnFg: '#102BFF', btnBg: '#FFFFFF', label: '01 + 02', name: 'Both Links', tag: 'A small team covering outreach and support together.', price: fmt(c.p[1]), unit, hot: true, feats: ['2–3 specialists, full-time coverage', 'Outreach and client support', 'Dedicated lead and quality reviews', 'CRM management included', 'Review call every two weeks'], cta: 'Talk about Both Links' },
+      { ...light, label: '01 + 02 + MORE', name: 'Full Desk', tag: 'Your whole growth and support operation, run by us.', price: 'Custom', unit: 'scoped to your team', hot: false, feats: ['4+ specialists across all services', 'Agreed service levels', 'Coverage across several time zones', 'Monthly leadership review', 'Priority hiring'], cta: 'Plan a Full Desk' }
+    ];
+    const faqData = [
+      ['Do you only work with tech companies?', 'Mostly. Our teams are trained for AI, blockchain, SaaS and developer-tool products, where buyers ask technical questions and expect fast, accurate answers.'],
+      ['Which currencies can I pay in?', 'We invoice in US dollars, British pounds, euros, Canadian dollars, UAE dirhams and Nigerian naira. Pick yours in the pricing section to see your price.'],
+      ['Can your team work in my time zone?', 'Yes. We hire across time zones and schedule your specialists to match your customers’ business hours.'],
+      ['How is this different from hiring freelancers?', 'You get a managed team, not individuals to supervise. We recruit, train, review quality and replace people when needed. You talk to one GrowthDesk lead.'],
+      ['How do you keep our data safe?', 'Every specialist signs a confidentiality agreement and uses only the access you grant. We remove access the day a contract ends.'],
+      ['Can I change or cancel my plan?', 'Plans run monthly, or quarterly at a 10% discount. You can change services or team size with 14 days’ notice.']
+    ];
+    const faqs = faqData.map((f, i) => ({ q: f[0], a: f[1], open: S.faq === i, sign: S.faq === i ? '−' : '+', bd: S.faq === i ? '#102BFF' : '#C9D3EE', toggle: () => this.setState({ faq: S.faq === i ? -1 : i }) }));
+    return {
+      tasks: [
+        { link: '01 / OUTREACH', text: 'Follow up with 12 dev-tool founders who joined last week’s API webinar', status: 'IN PROGRESS', fg: '#FFFFFF', bg: '#102BFF' },
+        { link: '01 / OUTREACH', text: 'Demo booked: Series A AI start-up, Thursday 14:00 GMT', status: 'BOOKED', fg: '#071952', bg: '#DCE6FF' },
+        { link: '02 / CLIENT SUPPORT', text: 'Check the import log for a stalled set-up and update the client by 3 pm', status: 'DUE 15:00', fg: '#071952', bg: '#DCE6FF' },
+        { link: '02 / CLIENT SUPPORT', text: 'Win-back call with a paused wallet-infrastructure account', status: 'SCHEDULED', fg: '#0B0D12', bg: '#EDE5D2' }
+      ],
+      services, active: svcData[S.svc],
+      industries: ['AI and machine learning', 'Blockchain and Web3', 'SaaS', 'Developer tools', 'Fintech', 'Tech start-ups'],
+      steps: [
+        { n: '01 / LISTEN', title: 'Discovery call', body: 'A 30-minute call about who you sell to, where follow-up slips and what a good month looks like.' },
+        { n: '02 / MATCH', title: 'Build your team', body: 'We pick specialists from our network whose experience and time zone fit your customers.' },
+        { n: '03 / TRAIN', title: 'Learn your product', body: 'Your team learns your product, tools and tone of voice before speaking to a single prospect or client.' },
+        { n: '04 / RUN', title: 'Manage and report', body: 'A GrowthDesk lead reviews work daily and sends a weekly report with results and the next step.' }
+      ],
+      currencies, plans, curName: c.name,
+      mFg: q ? '#0B0D12' : '#FFFFFF', mBg: q ? 'transparent' : '#102BFF',
+      qFg: q ? '#FFFFFF' : '#0B0D12', qBg: q ? '#102BFF' : 'transparent',
+      setMonthly: () => this.setState({ billing: 'm' }),
+      setQuarterly: () => this.setState({ billing: 'q' }),
+      perks: [
+        { n: '01', t: 'Paid on time', d: 'A fixed monthly fee, paid on the same date every month.' },
+        { n: '02', t: 'Real training', d: 'Product, CRM and communication training for every client.' },
+        { n: '03', t: 'Steady clients', d: 'We find the work, so you can focus on doing it well.' },
+        { n: '04', t: 'Room to grow', d: 'Strong specialists move up to team lead roles.' }
+      ],
+      faqs,
+      sent: S.sent, notSent: !S.sent, ticket: S.ticket, interest: S.interest,
+      pickInterest: (e) => this.setState({ interest: e.target.value }),
+      applyTalent: () => this.setState({ interest: 'Joining the GrowthDesk team', sent: false }),
+      submit: (e) => { e.preventDefault(); this.setState({ sent: true, ticket: 'GD-' + Math.floor(1000 + Math.random() * 9000) }); },
+      reset: () => this.setState({ sent: false })
+    };
+  }
+}
+</script>
+</body>
+</html>
